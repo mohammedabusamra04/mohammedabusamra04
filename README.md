@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111f,50:0c2d48,100:0284c7&height=220&section=header&text=Mohammed%20Abu%20Samra&fontSize=54&fontColor=E0F2FE&animation=fadeIn&fontAlignY=38&desc=Backend%20%26%20Automation%20Engineer&descAlignY=55&descAlign=50" width="100%"/>
+# ⚡ Mohammed Abu Samra
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=680&lines=Computer+Systems+Engineering+Student;Backend+Developer+%7C+Node.js+%26+TypeScript;Building+DeployMe+%E2%9A%A1+PostgreSQL+%2B+Redis+%2B+AI;Competitive+Programmer+%26+Freelance+Engineer" alt="Typing SVG" />
@@ -57,7 +57,7 @@ Engineer:
 🛠️ Tech Stack
 <div align="center">
 Languages
-<img src="https://www.google.com/search?q=https://skillicons.dev/icons%3Fi%3Dts,js,py,cpp,c,java%26theme%3Ddark" />
+<img src="https://skillicons.dev/icons?i=ts,js,py,cpp,c,java&theme=dark" />
 Backend & Databases
 <img src="https://www.google.com/search?q=https://skillicons.dev/icons%3Fi%3Dnodejs,express,fastapi,postgresql,prisma,sqlite,redis,mysql%26theme%3Ddark" />
 Frontend
@@ -159,13 +159,12 @@ Open To:
 
 📫 Connect
 <div align="center">
-<a href=""><img src="https://www.google.com/search?q=https://img.shields.io/badge/Gmail-0e7490%3Fstyle%3Dfor-the-badge%26logo%3Dgmail%26logoColor%3Dwhite%26labelColor%3D07111f" /></a>
-<a href="https://www.linkedin.com/in/mohammed-abu-samra-368251391/"><img src="https://www.google.com/search?q=https://www.google.com/url%3Fsa%3DE%26source%3Dgmail%26q%3Dhttps://img.shields.io/badge/LinkedIn-0284c7%3Fstyle%3Dfor-the-badge%2526logo%3Dlinkedin%2526logoColor%3Dwhite%2526labelColor%3D07111f" /></a>
-<a href="https://github.com/mohammedabusamra04"><img src="https://www.google.com/search?q=https://www.google.com/url%3Fsa%3DE%26source%3Dgmail%26q%3Dhttps://img.shields.io/badge/GitHub-0c2d48%3Fstyle%3Dfor-the-badge%2526logo%3Dgithub%2526logoColor%3D38BDF8%2526labelColor%3D07111f" /></a>
-<a href="https://www.google.com/search?q=https://www.google.com/url%3Fsa%3DE%26source%3Dgmail%26q%3Dhttps://t.me/DeployMeRadarBot"><img src="https://www.google.com/search?q=https://img.shields.io/badge/Telegram-%40DeployMeRadarBot-0369a1%3Fstyle%3Dfor-the-badge%26logo%3Dtelegram%26logoColor%3Dwhite%26labelColor%3D07111f" /></a>
+<a href="mailto:mohammedabosamra22@gmail.com"><img src="https://www.google.com/search?q=https://img.shields.io/badge/Gmail-0e7490%3Fstyle%3Dfor-the-badge%26logo%3Dgmail%26logoColor%3Dwhite%26labelColor%3D07111f" /></a>
+<a href="https://www.linkedin.com/in/mohammed-abu-samra-368251391/"><img src="https://www.google.com/url?sa=E&amp;source=gmail&amp;q=https://img.shields.io/badge/LinkedIn-0284c7?style=for-the-badge%26logo=linkedin%26logoColor=white%26labelColor=07111f" /></a>
+<a href="https://github.com/mohammedabusamra04"><img src="https://www.google.com/url?sa=E&source=gmail&q=https://img.shields.io/badge/GitHub-0c2d48?style=for-the-badge%26logo=github%26logoColor=38BDF8%26labelColor=07111f" /></a>
+<a href="https://www.google.com/url?sa=E&amp;source=gmail&amp;q=https://t.me/DeployMeRadarBot"><img src="https://www.google.com/search?q=https://img.shields.io/badge/Telegram-%40DeployMeRadarBot-0369a1%3Fstyle%3Dfor-the-badge%26logo%3Dtelegram%26logoColor%3Dwhite%26labelColor%3D07111f" /></a>
 </div>
 <div align="center">
 "Creativity is born from struggle."
-<img src="" width="100%"/>
 </div>
 
