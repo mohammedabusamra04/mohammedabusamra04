@@ -1,7 +1,7 @@
 <div align="center">
-⚡ Mohammed Abu Samra
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=110&text=Mohammed%20Abu%20Samra&fontSize=46&fontColor=38BDF8&fontAlignY=55" width="100%" alt="Mohammed Abu Samra" />
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=680&lines=Computer+Systems+Engineering+Student;Backend+Developer+%7C+Node.js+%26+TypeScript;Building+DeployMe+%E2%9A%A1+PostgreSQL+%2B+Redis+%2B+AI;Competitive+Programmer+%26+Freelance+Engineer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=E0F2FE&center=true&vCenter=true&width=680&lines=Computer+Systems+Engineering+Student;Backend+Developer+%7C+Node.js+%26+TypeScript;Building+DeployMe+%E2%9A%A1+PostgreSQL+%2B+Redis+%2B+AI;Competitive+Programmer+%26+Freelance+Engineer" alt="Typing SVG" />
 </a>
 <img src="https://img.shields.io/badge/Computer%20Systems%20Engineering-0c2d48?style=for-the-badge&logo=academia&logoColor=38BDF8&labelColor=07111f" />
 <img src="https://img.shields.io/badge/Location-Gaza%2C%20Palestine-0284c7?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=07111f" />
@@ -14,12 +14,11 @@
 <img src="https://img.shields.io/github/stars/mohammedabusamra04?label=Stars&style=for-the-badge&color=38bdf8&labelColor=07111f" />
 </div>
 👤 About Me
-<img align="right" width="38%" src="https://raw.githubusercontent.com/HackyDenny/HackyDenny/master/coding.gif" />
 I'm a Computer Systems Engineering student and Backend & Automation Developer, focused on designing production-grade APIs, scalable data pipelines, and reliable server-side architectures.
 My flagship live project is DeployMe (⁠@DeployMeRadarBot⁠), an automated multi-user job aggregation and matching platform built with Node.js, TypeScript, PostgreSQL, Prisma ORM, Redis, and Google Gemini, aggregating 13 Arab and global job sources with advisory locks, equivalence-class matching, and crash-resilient Telegram delivery.
 I also built EventPulse (a security-first event registration backend) and CP-31 Offline Judge (a FastAPI + C++ competitive programming judge). I approach engineering with a product mindset—writing SOLID, test-backed code and reasoning about race conditions, query budgets, and real-world scale.
-🎯 Open To:
 <div align="center">
+<p><strong>🎯 Open To</strong></p>
 <img src="https://img.shields.io/badge/Remote%20Backend%20Roles-0284c7?style=flat-square&labelColor=07111f" />
 <img src="https://img.shields.io/badge/AI%20%26%20Automation%20Engineering-0e7490?style=flat-square&labelColor=07111f" />
 <img src="https://img.shields.io/badge/Freelance%20Projects-0369a1?style=flat-square&labelColor=07111f" />
@@ -27,13 +26,13 @@ I also built EventPulse (a security-first event registration backend) and CP-31 
 </div>
 🛠️ Tech Stack
 <div align="center">
-Languages
+<p><strong>Languages</strong></p>
 <img src="https://skillicons.dev/icons?i=ts,js,py,cpp,c,java&theme=dark" />
-Backend & Databases
+<p><strong>Backend & Databases</strong></p>
 <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgresql,prisma,sqlite,redis,mysql&theme=dark" />
-Frontend
+<p><strong>Frontend</strong></p>
 <img src="https://skillicons.dev/icons?i=html,css,react,tailwind&theme=dark" />
-DevOps, Testing & Tooling
+<p><strong>DevOps, Testing & Tooling</strong></p>
 <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vitest,postman,vscode&theme=dark" />
 </div>
 🚀 Featured Projects
